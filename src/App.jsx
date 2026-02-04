@@ -20,20 +20,28 @@ import Navbar from './Components/Navbar.jsx'
 import NetflixSports from './Components/NetflixSports.jsx'
 import NetflixKids from './Components/NetflixKids.jsx'
 import NetflixSerial from './Components/NetflixSerial.jsx'
+import ErrorComponent from './Components/ErrorComponent.jsx'
+import Watch from './Components/Watch.jsx'
+import TeamDetails from './Components/TeamDetails.jsx'
+import Team from './Components/Team.jsx'
 
 function App() {
   return (
     <div>
       <Navbar />
-      <MapDemo />
-   {/* <Routes>
+   <Routes>
     <Route path="/netflixHome" element={<NeflixHome/>}/>
     <Route path='/netflixMovies' element={<NeflixMovies />} />
     <Route path='/netflixShows' element={<NetflixShows />} />
     <Route path='/netflixSports' element={<NetflixSports/>} />
     <Route path='/netflixKids' element={<NetflixKids/>} />
     <Route path='/netflixSerial' element={<NetflixSerial/>}/>
-   </Routes> */}
+    <Route path='/netflixSerial' element={<NetflixSerial/>}/>
+    <Route path='/teamName' element={<TeamDetails/>}/>
+    <Route path='/team/:name' element={<Team/>} />
+    <Route path='/watch/:name' element={<Watch/>}/>
+    <Route path='/*' element={<ErrorComponent/>} />
+   </Routes>
     </div>
   )
 }

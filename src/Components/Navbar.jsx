@@ -13,7 +13,7 @@ const Navbar = () => {
         fontFamily: "Arial, sans-serif"
       }}
     >
-      <Link
+      <Link to='/netflixHome'
         style={{
           fontSize: "20px",
           fontWeight: "bold",
@@ -99,6 +99,16 @@ const Navbar = () => {
               fontWeight: "bold"
           }}>
            Serials
+          </Link>
+        </li>
+          <li style={{ marginRight: "20px" }}>
+          <Link to='/teamName'
+          style={{
+              color: "white",
+              textDecoration: "none",
+              fontWeight: "bold"
+          }}>
+           Team
           </Link>
         </li>
       </ul>
